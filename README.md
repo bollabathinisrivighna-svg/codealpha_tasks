@@ -45,4 +45,4 @@ Task2_FAQ_Chatbot/
 CodeAlpha Artificial Intelligence Internship
 
 ## Author
-Sri Vigna
+Srivighna
